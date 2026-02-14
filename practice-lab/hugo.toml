@@ -1,0 +1,30 @@
+baseURL = 'https://example.org/'
+languageCode = 'ru-ru'
+title = 'Справочный лингвистический веб-сервис'
+theme = 'ananke'
+
+[menu]
+  [[menu.main]]
+    name = 'Главная'
+    url = '/'
+    weight = 10
+    
+  [[menu.main]]
+    name = 'О проекте'
+    url = '/about/'
+    weight = 20
+
+  [[menu.main]]
+    name = 'Участники'
+    url = '/members/'
+    weight = 30
+
+  [[menu.main]]
+    name = 'Журнал'
+    url = '/journal/'
+    weight = 40
+
+  [[menu.main]]
+    name = 'Ресурсы'
+    url = '/resources/'
+    weight = 50
